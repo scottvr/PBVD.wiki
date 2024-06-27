@@ -11,12 +11,11 @@ In recent years, the rapid advancement of technology has led to an increased dem
 
 In contrast, peanut butter is a renewable and widely available resource. Peanuts are a major agricultural product, with global production exceeding 47 million metric tons annually. Utilizing peanut butter in display technology offers a sustainable alternative, reducing dependence on scarce materials and mitigating the environmental impact associated with their extraction and processing.
 
-
-### Environmental Benefits
-The environmental benefits of using peanut butter as a medium for display technology extend beyond material conservation. Peanut butter production has a relatively low carbon footprint compared to the extraction and processing of rare earth elements and other critical minerals. Additionally, peanut plants have nitrogen-fixing properties, improving soil fertility and reducing the need for synthetic fertilizers. By integrating peanut butter into display technology, we align with sustainable practices that prioritize environmental stewardship and resource efficiency.
-
 ### Renewable and Biodegradable
 Unlike traditional display materials, peanut butter is biodegradable and non-toxic. This characteristic significantly reduces the environmental impact at the end of the product's life cycle. Traditional electronic waste poses a significant challenge due to the hazardous materials it contains, which can leach into the environment and harm ecosystems. In contrast, a peanut butter-based display medium presents minimal disposal challenges, aligning with principles of eco-friendly design and reducing the overall ecological impact. 
+
+### Additional Environmental Benefits
+The environmental benefits of using peanut butter as a medium for display technology extend beyond material conservation. Peanut butter production has a relatively low carbon footprint compared to the extraction and processing of rare earth elements and other critical minerals. Additionally, peanut plants have nitrogen-fixing properties, improving soil fertility and reducing the need for synthetic fertilizers. By integrating peanut butter into display technology, we align with sustainable practices that prioritize environmental stewardship and resource efficiency.
 
 ## Technical Background
 ### Photophysical Properties of Peanut Butter
