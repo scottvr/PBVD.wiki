@@ -43,19 +43,8 @@ The steppers are moved to the target position using the moveTo function. The run
 The effective refresh and retrace rate of the Peanut Butter Vector Display (PBVD) is influenced by the mechanical limitations of the stepper motors, the luminescent properties of the peanut butter substrate, and the distance between the laser and the display surface.
 
 ### Laser Dot Traversal Speed
-The stepper motors, operating at an average speed of 33.333 rpm (approximately 3.49 rad/s), enable the laser to pivot around its axes, resulting in the laser dot traversing the display surface. The linear speed 
-𝑣
-v of the laser dot is a function of the angular velocity 
-𝜔
-ω and the distance 
-𝑑
-d from the laser to the display surface, given by 
-𝑣
-=
-𝜔
-⋅
-𝑑
-v=ω⋅d.
+
+The stepper motors, operating at an average speed of 33.333 rpm (approximately 3.49 rad/s), enable the laser to pivot around its axes, resulting in the laser dot traversing the display surface. The linear speed 𝑣 v of the laser dot is a function of the angular velocity 𝜔 and the distance 𝑑 from the laser to the display surface, given by 𝑣 = 𝜔 ⋅ 𝑑
 
 For instance, when the laser is positioned 12 inches (0.3048 meters) from the display surface, the linear speed of the laser dot is approximately 1.064 meters per second. Conversely, when the laser is positioned 7 inches (0.1778 meters) from the display surface, the linear speed reduces to approximately 0.621 meters per second. In application, the laser was positioned much further from the display panel (1 meter or greater.)
 
