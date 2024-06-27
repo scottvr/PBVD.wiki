@@ -18,12 +18,7 @@ The agricultural sector generates substantial quantities of by-products and wast
 The environmental benefits of using peanut butter as a medium for display technology extend beyond material conservation. Peanut butter production has a relatively low carbon footprint compared to the extraction and processing of rare earth elements and other critical minerals. Additionally, peanut plants have nitrogen-fixing properties, improving soil fertility and reducing the need for synthetic fertilizers. By integrating peanut butter into display technology, we align with sustainable practices that prioritize environmental stewardship and resource efficiency.
 
 ### Renewable and Biodegradable
-Unlike traditional display materials, peanut butter is biodegradable and non-toxic. This characteristic significantly reduces the environmental impact at the end of the product's life cycle. Traditional electronic waste poses a significant challenge due to the hazardous materials it contains, which can leach into the environment and harm ecosystems. In contrast, a peanut butter-based display medium presents minimal disposal challenges, aligning with principles of eco-friendly design and reducing the overall ecological footprint.
-
-### Innovative Engineering and Resourcefulness
-The Peanut Butter Vector Display (PBVD) embodies innovative engineering and resourcefulness by leveraging the unique properties of peanut butter for display purposes. The phosphorescent and delayed luminescence characteristics of peanut butter, when excited by a 405nm diode laser, enable the creation of glowing images. This novel application demonstrates the potential for alternative materials to be used in advanced technological solutions, showcasing how creativity and scientific ingenuity can overcome material limitations and contribute to sustainable development.
-
-
+Unlike traditional display materials, peanut butter is biodegradable and non-toxic. This characteristic significantly reduces the environmental impact at the end of the product's life cycle. Traditional electronic waste poses a significant challenge due to the hazardous materials it contains, which can leach into the environment and harm ecosystems. In contrast, a peanut butter-based display medium presents minimal disposal challenges, aligning with principles of eco-friendly design and reducing the overall ecological impact. 
 
 ## Technical Background
 ### Photophysical Properties of Peanut Butter
