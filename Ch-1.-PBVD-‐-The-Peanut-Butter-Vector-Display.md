@@ -5,6 +5,26 @@ This paper presents the design and implementation of a novel display technology 
 ## Introduction
 The PBVD represents a groundbreaking advancement in display technology, harnessing the photophysical properties of peanut butter. This system capitalizes on the phenomenon where peanut butter exhibits a temporary luminescence when exposed to blue or ultraviolet light, likely due to a combination of phosphorescence from phenolic compounds and delayed luminescence from lipid structures. This paper outlines the design considerations, construction methodology, and operational principles of the PBVD, providing a comprehensive guide for replication and further development.
 
+## Context and Motivation
+### Addressing Material Scarcity
+In recent years, the rapid advancement of technology has led to an increased demand for materials used in traditional display technologies, such as LEDs, LCDs, and CRTs. These technologies rely on rare earth elements, indium, gallium, and other critical minerals, which are becoming increasingly scarce and expensive. The mining and extraction processes for these materials often result in significant environmental degradation, including habitat destruction, soil contamination, and water pollution.
+
+In contrast, peanut butter is a renewable and widely available resource. Peanuts are a major agricultural product, with global production exceeding 47 million metric tons annually. Utilizing peanut butter in display technology offers a sustainable alternative, reducing dependence on scarce materials and mitigating the environmental impact associated with their extraction and processing.
+
+### Leveraging Agricultural By-Products
+The agricultural sector generates substantial quantities of by-products and waste, which often go underutilized. Peanuts themselves are a source of valuable by-products, such as peanut shells and peanut oil. By repurposing peanut butter, a value-added product of peanuts, for use in display technology, we can enhance the value chain and promote the circular economy. This approach not only provides a novel application for peanut butter but also contributes to reducing food waste and maximizing the utility of agricultural produce.
+
+### Environmental Benefits
+The environmental benefits of using peanut butter as a medium for display technology extend beyond material conservation. Peanut butter production has a relatively low carbon footprint compared to the extraction and processing of rare earth elements and other critical minerals. Additionally, peanut plants have nitrogen-fixing properties, improving soil fertility and reducing the need for synthetic fertilizers. By integrating peanut butter into display technology, we align with sustainable practices that prioritize environmental stewardship and resource efficiency.
+
+### Renewable and Biodegradable
+Unlike traditional display materials, peanut butter is biodegradable and non-toxic. This characteristic significantly reduces the environmental impact at the end of the product's life cycle. Traditional electronic waste poses a significant challenge due to the hazardous materials it contains, which can leach into the environment and harm ecosystems. In contrast, a peanut butter-based display medium presents minimal disposal challenges, aligning with principles of eco-friendly design and reducing the overall ecological footprint.
+
+### Innovative Engineering and Resourcefulness
+The Peanut Butter Vector Display (PBVD) embodies innovative engineering and resourcefulness by leveraging the unique properties of peanut butter for display purposes. The phosphorescent and delayed luminescence characteristics of peanut butter, when excited by a 405nm diode laser, enable the creation of glowing images. This novel application demonstrates the potential for alternative materials to be used in advanced technological solutions, showcasing how creativity and scientific ingenuity can overcome material limitations and contribute to sustainable development.
+
+
+
 ## Technical Background
 ### Photophysical Properties of Peanut Butter
 Peanut butter, a complex colloidal system composed primarily of proteins, lipids, and phenolic compounds, has been observed to exhibit short-lived luminescence under specific wavelengths of light. The primary mechanisms believed to contribute to this phenomenon are:
