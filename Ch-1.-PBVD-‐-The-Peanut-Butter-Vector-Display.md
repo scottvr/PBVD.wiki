@@ -26,14 +26,15 @@ Phenolic compounds, such as those found in peanut butter, can exhibit phosphores
 
 ## Design Considerations
 ### Frame Construction
-The PBVD utilizes a plexiglass frame engineered to maintain structural integrity while allowing for precise injection and containment of peanut butter. The frame dimensions are optimized for laser scanning efficiency and image stability. Key features include:
+The PBVD utilizes a plexiglass frame engineered to maintain structural integrity while allowing for precise injection and containment of peanut butter.
+
 ### Injection Port 
 Allows for uniform distribution of peanut butter across the display plane.
 ### Sealing Mechanism 
 Ensures containment of peanut butter and prevents leakage, maintaining consistent optical properties.
 ### Laser Module
 A 200mW 405nm diode laser module is employed to induce luminescence in the peanut butter. The choice of wavelength (405nm) corresponds to the optimal excitation spectrum for the luminescent compounds within peanut butter. 
-Key specifications include:
+Laser specifications include:
 - Power Output: 200mW, providing sufficient energy for visible luminescence without causing thermal degradation of the medium.
 - Beam Divergence: Optimized for precise vector scanning over the display plane.
 ### Mechanical Yoke System
@@ -55,6 +56,8 @@ Microcontroller-based system for real-time adjustment of laser trajectory based 
 - Laser Activation: Activate the laser module and begin vector scanning. The laser will induce luminescence in the peanut butter along the defined vectors, creating a visible image.
 - Image Stabilization: Adjust scanning parameters as necessary to optimize image stability and brightness.
 
-## Conclusion
+## Summary and Additional Topics
 The Peanut Butter Vector Display (PBVD) demonstrates a novel approach to display technology, combining the unique luminescent properties of peanut butter with precise laser control. This innovative system opens new avenues for edible displays and serves as a testament to the potential of unconventional materials in technological applications. 
 Further research and development could explore additional edible mediums and enhance system integration for broader applications.
+
+The rest of this document will go into the specifics of physical construction-assembly, and control code principles and technical design consideration details. 
