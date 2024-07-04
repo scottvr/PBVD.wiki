@@ -20,7 +20,7 @@ Control the laser's activation to draw the desired patterns on the peanut butter
 
 ## Vector drawing
 
-A simple drive is provided in the code directory that can be used as a framework to develop further. 
+A simple driver is provided in the code directory that can be used as a framework to develop further. 
 Explanation of the Sketch:
 Hardware Initialization:
 
