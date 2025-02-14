@@ -69,7 +69,7 @@
 
 5. Consumables
   - Peanut Butter:
-    - Quantity: 1 jar
+    - Quantity: 1 (sold as 3x170g jars) ADJUST FOR VOLUME OF YOUR ENCLOSURE.
     - Description: NIST SRM 2387 standard peanut butter
          
 6. Safety Equipment
@@ -95,7 +95,7 @@ Timing Belts and Pulleys	2 sets	$15	$30
 Mounting Hardware	-	$20	$20
 Power Supply	1	$15	$15
 Wiring and Connectors	Assorted	$10	$10
-NIST Standard Peanut Butter	1 jar	$150	$150
+NIST Standard Peanut Butter	1x 3 jars 	$1217	$1217
 Laser Safety Goggles	1 pair	$25	$25
-Total Estimated Cost	-	-	$520
+Total Estimated Cost	-	-	~1500
 This BOM provides a comprehensive list of components required for constructing the PBVD, along with estimated costs. Each item is chosen to ensure functionality, safety, and reliability.
