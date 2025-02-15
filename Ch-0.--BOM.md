@@ -69,7 +69,7 @@
 
 5. Consumables
   - Peanut Butter:
-    - Quantity: 1 (sold as 3x170g jars) ADJUST FOR VOLUME OF YOUR ENCLOSURE.
+    - Quantity: 4 (sold as 3x170g jars) ADJUST FOR VOLUME OF YOUR ENCLOSURE.
     - Description: NIST SRM 2387 standard peanut butter
          
 6. Safety Equipment
