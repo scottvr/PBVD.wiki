@@ -97,5 +97,5 @@ Power Supply	1	$15	$15
 Wiring and Connectors	Assorted	$10	$10
 NIST Standard Peanut Butter	4x 3 jars 	$1217	$4868
 Laser Safety Goggles	1 pair	$25	$25
-Total Estimated Cost	-	-	~1500
+Total Estimated Cost	-	-	~5100
 This BOM provides a comprehensive list of components required for constructing the PBVD, along with estimated costs. Each item is chosen to ensure functionality, safety, and reliability.
