@@ -32,7 +32,7 @@ Silicone or Rubber Sealant
 
 # 2. Peanut Butter Injection
 ## Materials:
-- NIST Standard Peanut Butter (NIST SRM 2387) or PB of your choice
+- NIST Standard Peanut Butter (NIST SRM 2387) or PB of your choice (approximately 2.2L, or =~ 0.6 gallon)
 
 ## Procedure:
 
